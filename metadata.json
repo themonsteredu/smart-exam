@@ -1,0 +1,6 @@
+{
+  "name": "AI 시험지 분석기",
+  "description": "시험지 사진을 업로드하면 AI가 자동으로 채점하고 한글 해설을 포함한 맞춤형 학습 계획 및 피드백 오답 보고서를 제공합니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
